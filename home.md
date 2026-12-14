@@ -6,7 +6,7 @@
 <img class="mf-art" src="resources/images/faces.webp" width="1536" height="1024" alt="">
 <section class="mf-project" aria-labelledby="mf-core-title">
 <h2 id="mf-core-title"><a href="#/core41">MyFaces Core</a></h2>
-<p>An implementation of the Jakarta Faces specification. Run it on Tomcat, Jetty or Quarkus.</p>
+<p>An implementation of the Jakarta Faces specification. Run it on Tomcat, Jetty, Quarkus, WildFly or any other Jakarta EE server. It ships with Apache TomEE and Open Liberty.</p>
 <div class="mf-project-links">
 <a href="#/coregettingstarted">Getting started</a>
 <a href="#/core41">Documentation</a>
