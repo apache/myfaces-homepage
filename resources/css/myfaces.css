@@ -539,7 +539,7 @@ body[data-section="news"] .app-sub-sidebar {
 .mf-footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-bottom: 1rem; }
 .mf-footer nav a { color: var(--text); font-weight: 550; }
 .mf-footer .mf-footer-logos { display: flex; align-items: center; gap: 14px; margin-bottom: 1rem; }
-.mf-footer .mf-footer-logos img { height: 30px; }
+.mf-footer .mf-footer-logos img { height: 52px; }
 :root[data-theme="dark"] .mf-footer .asf-logo { filter: brightness(0) invert(.85); }
 
 /* ---------- legacy redirects ---------- */

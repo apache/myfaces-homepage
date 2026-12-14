@@ -249,7 +249,7 @@
   var FOOTER = [
     '<footer class="mf-footer">',
     '<div class="mf-footer-logos">',
-    '<a href="https://www.apache.org/" aria-label="The Apache Software Foundation"><img class="asf-logo" src="resources/images/apache-small.png" alt="The Apache Software Foundation"></a>',
+    '<a href="https://www.apache.org/" aria-label="The Apache Software Foundation"><img class="asf-logo" src="resources/images/asf_logo_wide.svg" alt="The Apache Software Foundation"></a>',
     '</div>',
     '<nav aria-label="Apache Software Foundation">',
     '<a href="https://www.apache.org/">Foundation</a>',
@@ -262,7 +262,7 @@
     '</nav>',
     '<p>Copyright &copy; 2002-' + year + ' The Apache Software Foundation. Licensed under the ',
     '<a href="https://www.apache.org/licenses/">Apache License, Version 2.0</a>.</p>',
-    '<p>Apache MyFaces, Apache Tobago, Apache, the Apache feather logo, and the Apache MyFaces project logos are either registered trademarks or trademarks of The Apache Software Foundation in the United States and other countries.</p>',
+    '<p>Apache MyFaces, Apache Tobago, Apache, the Apache logo, and the Apache MyFaces project logos are either registered trademarks or trademarks of The Apache Software Foundation in the United States and other countries.</p>',
     '</footer>'
   ].join('');
 
