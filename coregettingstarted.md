@@ -1,7 +1,7 @@
 # Apache MyFaces Core - Getting Started
 
 ## Build
-Checkout from [Apache GitBox](https://gitbox.apache.org/repos/asf?p=myfaces.git) or [GitHub](https://github.com/apache/myfaces) and run `mvn clean install`
+Check out the source from [Apache GitBox](https://gitbox.apache.org/repos/asf?p=myfaces.git) or [GitHub](https://github.com/apache/myfaces) and run `mvn clean install`
 
 ## Useful links
 * Builds: [Jenkins](https://ci-builds.apache.org/job/MyFaces/), [GitHub Actions](https://github.com/apache/myfaces/actions)
@@ -12,9 +12,9 @@ Checkout from [Apache GitBox](https://gitbox.apache.org/repos/asf?p=myfaces.git)
 ## Usage
 
 Apache MyFaces Core can be deployed to any Servlet Container (like Tomcat, Jetty) inside the WAR or inside the container (/tomcat/lib).  
-If you want to deploy it, instead of Mojarra, inside a Application Server like Glassfish or JBoss, please check the documentation of the Application Server.  
+If you want to deploy it, instead of Mojarra, inside an application server like GlassFish or JBoss, please check the documentation of the application server.  
 
-We also have a Quarkus extensions since 2.3-next.  
+We also have a Quarkus extension since 2.3-next.  
 
 
 ### Dependency
@@ -22,26 +22,26 @@ We also have a Quarkus extensions since 2.3-next.
 <dependency>
     <groupId>org.apache.myfaces.core</groupId>
     <artifactId>myfaces-api</artifactId>
-    <version>2.3-next-M3</version>
+    <version>4.1.4</version>
 </dependency>
 <dependency>
     <groupId>org.apache.myfaces.core</groupId>
     <artifactId>myfaces-impl</artifactId>
-    <version>2.3-next-M3</version>
+    <version>4.1.4</version>
 </dependency>
 ```
 
 ### web.xml
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
-         version="3.1">
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
 
     <servlet>
         <servlet-name>Faces Servlet</servlet-name>
-        <servlet-class>javax.faces.webapp.FacesServlet</servlet-class>
+        <servlet-class>jakarta.faces.webapp.FacesServlet</servlet-class>
     </servlet>
     <servlet-mapping>
         <servlet-name>Faces Servlet</servlet-name>
@@ -55,8 +55,8 @@ We also have a Quarkus extensions since 2.3-next.
 ```xml
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml"
-  xmlns:f="http://xmlns.jcp.org/jsf/core"
-  xmlns:h="http://xmlns.jcp.org/jsf/html">
+  xmlns:f="jakarta.faces.core"
+  xmlns:h="jakarta.faces.html">
 
   <h:head>
 
@@ -82,7 +82,7 @@ Since 2.3-next a Quarkus extension is available:
 </dependency>
 ```
 
-The easiest way to getting started is to clone our sample project, which can be found here: https://github.com/apache/myfaces/blob/master/extensions/quarkus/showcase/
+The easiest way to get started is to clone our sample project, which can be found here: https://github.com/apache/myfaces/blob/main/extensions/quarkus/showcase/
 
 ### Not supported features:
 * Quarkus Uber-JARs are not supported (See: https://issues.apache.org/jira/browse/MYFACES-4427)

@@ -237,7 +237,7 @@
         var link = document.createElement('a');
         link.href = item.href;
         var title = document.createElement('strong');
-        title.textContent = item.title.replace(/ released$/i, '');
+        title.textContent = item.title.replace(/ released$/i, '').replace(/^Apache Tobago/, 'MyFaces Tobago');
         link.append(releaseDate(item), title);
         target.appendChild(link);
       });
@@ -260,7 +260,7 @@
     '<a href="https://www.apache.org/foundation/thanks.html">Thanks</a>',
     '<a href="https://privacy.apache.org/policies/privacy-policy-public.html">Privacy</a>',
     '</nav>',
-    '<p>Copyright &copy; 2002-' + year + ' The Apache Software Foundation, Licensed under the ',
+    '<p>Copyright &copy; 2002-' + year + ' The Apache Software Foundation. Licensed under the ',
     '<a href="https://www.apache.org/licenses/">Apache License, Version 2.0</a>.</p>',
     '<p>Apache MyFaces, Apache Tobago, Apache, the Apache feather logo, and the Apache MyFaces project logos are either registered trademarks or trademarks of The Apache Software Foundation in the United States and other countries.</p>',
     '</footer>'

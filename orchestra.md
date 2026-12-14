@@ -1,6 +1,6 @@
 # Apache MyFaces Orchestra 
 
-> :warning: **This project is in maintaneance mode**
+> :warning: **This project is in maintenance mode**
 
 Orchestra is a small library based on JSF and Spring, that can be used in web applications to provide the following features:
 
@@ -9,9 +9,9 @@ Orchestra is a small library based on JSF and Spring, that can be used in web ap
 * Declarative transaction annotations.
 * A "dynaForm" JSF component that helps create forms for editing persistent data.
 
-Together these features ease development of applications that perform a lot of persistence (ie are strongly coupled with a database). In particular, the dynaForm component (which requires the other parts of Orchestra) makes it easy to write the "data entry" type applications that Oracle Forms or Microsoft Access specialise in.
+Together these features ease development of applications that perform a lot of persistence (i.e. are strongly coupled with a database). In particular, the dynaForm component (which requires the other parts of Orchestra) makes it easy to write the "data entry" type applications that Oracle Forms or Microsoft Access specialise in.
 
-Orchestra currently supports JSF1.1, JSF1.2 and JSF2.0.
+Orchestra currently supports JSF 1.1, JSF 1.2 and JSF 2.0.
 
 ## Links
 

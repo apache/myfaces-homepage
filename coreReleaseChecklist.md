@@ -11,7 +11,7 @@ Before performing the release you need to configure your environment if you have
 * Go to the section SETUP YOUR DEVELOPMENT ENVIRONMENT and generate the pgp key signature. Don't forget to distribute the public key step. [Generate PGP signature](https://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/#.Vm9Km8q22-q).
 
 **NOTE**: For convenience, if you have multiple GPG keys, you can update your settings.xml to include a profile containing the gpg.executable, gpg.keyname, and gpg.passphrase properties. This profile can also be specified as an active profile. By including the GPG keyname, Maven will use that specific key when signing the release JARs.
-,
+
 **NOTE**: You can ignore sections GETTING YOUR PROJECT SETUP IN THE NEXUS REPOSITORY and MAVEN SPECIFIC PREPARATIONS AND PROCEDURES but reading the whole document will help you understand the release process. Also, we don't need to setup the project in nexus repository by creating a JIRA issue.
 
 Some useful links/resources:
@@ -28,19 +28,19 @@ Once the environment is configured, you need to checkout the MyFaces development
 ```
 mvn clean install
 mvn install -Pgenerate-assembly -Papache-release -Dgpg.passphrase=yourphrase
-# The dryRun=true don't checkin or tag anything in the scm repository, or modify the checkout. 
+# With dryRun=true nothing is checked in or tagged in the scm repository, and the checkout is not modified. 
 # Useful to check modifications to poms and scm operations.
 mvn release:prepare -DprepareRelease=true -DdryRun=true
-# Run again this command to prepare release 
+# Run this command again to prepare the release 
 # and commit to https://github.com/apache/myfaces/tags repository.
 mvn release:prepare -DprepareRelease=true -Dresume=false 
 ```
 
-**NOTE**: Preparing the release will create the new tag in SVN, automatically checking in on your behalf.
+**NOTE**: Preparing the release will create the new tag in Git, automatically checking in on your behalf.
 
 **NOTE**: If you're located in Europe then release:prepare may fail with 'Unable to tag SCM' and 'svn: No such revision X'. Wait 10 seconds and run mvn release:prepare again.
 
-**NOTE**: If you see a message like "You don't have a SNAPSHOT project in the reactor projects list" it means that the workspace directory is not cleaned and Maven uses the old temporary files which contain some weird versions instead of the current SNAPSHOTs. You will have to do a mvn release:clean or start the process again from the beginning. Maven no snapshot in the project
+**NOTE**: If you see a message like "You don't have a SNAPSHOT project in the reactor projects list" it means that the workspace directory is not cleaned and Maven uses the old temporary files which contain some weird versions instead of the current SNAPSHOTs. You will have to do a mvn release:clean or start the process again from the beginning.
 
 **NOTE**: If you have an issue like the one below when running the command "mvn release:prepare -DprepareRelease=true" that's because the local directory .m2/repository/org/apache/myfaces/core does not have the assembly files for the version to be released.
 
@@ -55,18 +55,18 @@ org.apache.myfaces.core:myfaces-api:jar:javadoc:x.x.x in tomcat (http://tomcat.a
                     
 ```
 
-To fix the issue, run again the following command to generate the assembly files for the version to be released
+To fix the issue, run the following command again to generate the assembly files for the version to be released
 
 ```
 mvn install -Pgenerate-assembly -Papache-release -Dgpg.passphrase=yourphrase
 ```
 
 
-Finally, execute again the release prepare command: "mvn release:prepare -DprepareRelease=true -Dresume=false" 
+Finally, execute the release prepare command again: "mvn release:prepare -DprepareRelease=true -Dresume=false" 
 
 #### 1.2 Verify
 
-Verify that the new tag myfaces-core-module-x.x.x was created: MyFaces Core Tags
+Verify that the new tag myfaces-core-module-x.x.x was created: [MyFaces Core Tags](https://github.com/apache/myfaces/tags)
 
 You should be able to checkout myfaces-core-module-x.x.x and run: mvn install
 
@@ -82,7 +82,7 @@ mvn release:perform -DperformRelease=true
 
 **NOTE**: This command is run from the local MyFaces 2.3.x development branch.
 
-**NOTE**: You should be able to verify that the release is now available in the Nexus Repository. For more information check step 5 of this checklist.
+**NOTE**: You should be able to verify that the release is now available in the Nexus Repository. For more information check step 4.1 of this checklist.
 
 
 Some useful links/resources:
@@ -94,10 +94,10 @@ Some useful links/resources:
 
 * Create the new version
 * Find resolved issues and close them
-* Move unresolved issues moved to new version
+* Move unresolved issues to the new version
 * Don't forget to change to "released" the version you are trying to release in the JIRA dashboard!
 
-Go to the following link perform these steps under the MyFaces Core Project: [JIRA Dashboard](https://issues.apache.org/jira/secure/Dashboard.jspa)
+Go to the following link to perform these steps under the MyFaces Core Project: [JIRA Dashboard](https://issues.apache.org/jira/secure/Dashboard.jspa)
 
 ## 3. Technology Compatibility Kit (TCK)
 
@@ -112,7 +112,7 @@ Assemblies are generated automatically by maven on release:perform step and shou
 Login to nexus repository using the id.apache.org account: [Nexus Repository](https://repository.apache.org/)
 Go to "Build Promotion" / "Staging Repositories" and look for orgapachemyfaces-xxxx repository. Click "close" so the artifacts can be downloaded.
 
-**NOTE**: If the artifacts have some bug when testing them you can click "drop"; if the artifacts are approved, follow the Step 8 in this wiki, so you can release them.
+**NOTE**: If the artifacts have some bug when testing them you can click "drop"; if the artifacts are approved, follow step 7.1 of this checklist, so you can release them.
 
 More information here: Locate and examine your staging repository
 
@@ -122,7 +122,7 @@ Example link: https://repository.apache.org/content/repositories/orgapachemyface
 
 #### 4.2 Generate manually (Skip as people.apache.org is shut down)
 
-Otherwise you can generate them manually. Try to do it automatically javadoc and other stuff SUCCESS. It generate myfaces-core-2.3.0-bin.tar.gz and zip
+Otherwise you can generate them manually. Try to do it automatically javadoc and other stuff SUCCESS. It generates myfaces-core-2.3.0-bin.tar.gz and zip
 
 ```
 mvn install -Pgenerate-assembly
@@ -227,10 +227,10 @@ Placeholders to replace:
 
 #### 7.1 Close repository
 
-Now that the voting is closed, go the [Nexus Repository](https://repository.apache.org/) and find the myfaces 2.3.0 repo (example: orgapachemyfaces-1130) and click the release button (the automatically drop after release checkbox is checked by default, leave it checked). More information here: [Close and drop or release your staging repository](http://central.sonatype.org/pages/releasing-the-deployment.html#close-and-drop-or-release-your-staging-repository)
+Now that the voting is closed, go to the [Nexus Repository](https://repository.apache.org/) and find the myfaces 2.3.0 repo (example: orgapachemyfaces-1130) and click the release button (the automatically drop after release checkbox is checked by default, leave it checked). More information here: [Close and drop or release your staging repository](http://central.sonatype.org/pages/releasing-the-deployment.html#close-and-drop-or-release-your-staging-repository)
 
 Some useful links/resources:
-* Link with information about where we need to upload the assembly files: [Where do release go](http://www.apache.org/legal/release-policy.html#where-do-releases-go)
+* Link with information about where we need to upload the assembly files: [Where do releases go](http://www.apache.org/legal/release-policy.html#where-do-releases-go)
 * How to upload a release: [Upload CI](http://www.apache.org/legal/release-policy.html#upload-ci)
 
 #### 7.2 Upload artifacts to distribution
@@ -254,10 +254,10 @@ Otherwise, use an SVN client and add the release artifacts to the SVN dist repo:
 * myfaces-core-assembly-${VERSION}-bin.* should go under the binaries directory
 * myfaces-core-assembly-${VERSION}-src.* should go under the source directory
 
-**NOTE**: Providing MD5 or SHA1 checksum files is now discouraged for new releases, but still allowed for past releases. From now on, use the SHA512 checksum files generated by The MyFaces Release Artifacts script.
+**NOTE**: Providing MD5 or SHA1 checksum files is now discouraged for new releases, but still allowed for past releases. From now on, use the SHA512 checksum files generated by the MyFaces Release Artifacts script.
 
 
-Files can also be found in the following link once they are added to the SVN repo: [MyFaces Distribution Server](http://www.apache.org/dist/myfaces/)  
+Files can also be found in the following link once they are added to the SVN repo: [MyFaces Distribution Server](https://downloads.apache.org/myfaces/)  
 
 Remove the previous release from both binaries and source directories of the svn dist repo after adding the new release: [MyFaces Distribution Repository](https://dist.apache.org/repos/dist/release/myfaces)
 * Command: svn delete URL... -m "commit message"
@@ -266,7 +266,8 @@ Remove the previous release from both binaries and source directories of the svn
 
 #### 7.3 Add release to Reporter
 Add the release version and date to the Apache Committee Report Helper: [Add Release](https://reporter.apache.org/addrelease.html?myfaces)
-**NOTE**: If not release in JIRA yet (from Step 2), then the version change to "released" in the JIRA dashboard!
+
+**NOTE**: If the version is not released in JIRA yet (see step 2), change it to "released" in the JIRA dashboard!
 
 ## 8. Update Homepage
 
@@ -277,7 +278,7 @@ Add the release version and date to the Apache Committee Report Helper: [Add Rel
 
 ## 9. Announce
 
-Sent announcement mail
+Send announcement mail
 ```
 To: announce@apache.org, announce@myfaces.apache.org  
 Cc: dev@myfaces.apache.org, users@myfaces.apache.org   
@@ -294,7 +295,7 @@ Availability:
 MyFaces Core {VERSION} is available in both binary and source distributions:
 
 Download: 
-http://myfaces.apache.org/download.html
+https://myfaces.apache.org/#/core{VERSION_SHORT}
 
 Maven Central: 
 Group ID "org.apache.myfaces.core"
@@ -309,6 +310,7 @@ Apache MyFaces Team
 Placeholders to replace:
 
 * {VERSION} - The release version (e.g., 2.3.0, 3.0.0, 4.0.0)
+* {VERSION_SHORT} - The major and minor version without the dot, matching the coreX.md page of the homepage (e.g., 41 for 4.1.x)
 * {SPEC_DESCRIPTION} - Use one of the following based on version:
 For JSF 2.3 and lower: "MyFaces Core is a JavaServer™ Faces {JSF_VERSION} implementation as specified by JSR-{JSR_NUMBER}. JavaServer Faces (JSF) is a Java specification for building component-based user interfaces for web applications."
 For Jakarta Faces 3.0 and higher: "MyFaces Core is a Jakarta™ Faces {FACES_VERSION} implementation as specified by the Jakarta Faces specification. Jakarta Faces is a Jakarta EE specification for building component-based user interfaces for web applications."

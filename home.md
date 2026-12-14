@@ -16,7 +16,7 @@
 <a class="mf-download" href="#/core41?id=downloads"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></svg>Download 4.1.4</a>
 </section>
 <section class="mf-project mf-tobago" aria-labelledby="mf-tobago-title">
-<h2 id="mf-tobago-title"><a href="#/tobago">Apache Tobago</a></h2>
+<h2 id="mf-tobago-title"><a href="#/tobago">MyFaces Tobago</a></h2>
 <p>A Jakarta Faces component library for building business applications with forms, tables and flexible layouts.</p>
 <div class="mf-project-links">
 <a href="https://tobago-demo.apache.org/getting-started.html">Getting started</a>
@@ -52,7 +52,7 @@
 <div class="mf-compat">
 <div class="mf-tabs" role="tablist" aria-label="Project versions">
 <button type="button" role="tab" id="mf-tab-core" aria-controls="mf-core-versions" aria-selected="true">MyFaces Core</button>
-<button type="button" role="tab" id="mf-tab-tobago" aria-controls="mf-tobago-versions" aria-selected="false">Apache Tobago</button>
+<button type="button" role="tab" id="mf-tab-tobago" aria-controls="mf-tobago-versions" aria-selected="false">MyFaces Tobago</button>
 </div>
 <div role="tabpanel" id="mf-core-versions" aria-labelledby="mf-tab-core">
 <div class="mf-table-scroll" tabindex="0" role="region" aria-label="Core versions">
@@ -159,14 +159,14 @@ public class HelloBean implements Serializable {
 </section>
 </details>
 <details class="mf-guide">
-<summary>Apache Tobago setup and examples</summary>
+<summary>MyFaces Tobago setup and examples</summary>
 <p>Follow the <a href="https://tobago-demo.apache.org/getting-started.html">Tobago getting started guide</a> to configure your project. The <a href="https://tobago-demo.apache.org/">component showcase</a> includes working examples and their source code.</p>
 </details>
 <section class="mf-section" aria-labelledby="mf-inactive">
 <div class="mf-section-head">
 <div>
 <h2 id="mf-inactive">Inactive projects</h2>
-<p>These projects are in maintenance mode and no longer actively developed.</p>
+<p>These projects are in maintenance mode and are no longer actively developed.</p>
 </div>
 </div>
 <div class="mf-inactive">

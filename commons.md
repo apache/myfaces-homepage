@@ -1,6 +1,6 @@
 # Apache MyFaces Commons
 
-> :warning: **This project is in maintaneance mode**
+> :warning: **This project is in maintenance mode**
 
 This project contains non-renderkit-specific code that can be used with any JSF framework.
 
@@ -11,7 +11,7 @@ The modules available (each one is a jar file) are listed below:
 * myfaces-validators
 * myfaces-commons-utils
 
-Myfaces Commons comes with jar compatible with JSF 1.1 (but those packages are JDK 1.5 compatible), JSF 1.2 and JSF 2.0.
+MyFaces Commons comes with JARs compatible with JSF 1.1 (but those packages are JDK 1.5 compatible), JSF 1.2 and JSF 2.0.
 
 
 ## Links

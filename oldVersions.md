@@ -1,6 +1,8 @@
 # Apache MyFaces Core Versions
 
 
+[Apache MyFaces Core 2.2](#apache-myfaces-core-22)
+
 [Apache MyFaces Core 2.1](#apache-myfaces-core-21)
 
 [Apache MyFaces Core 2.0](#apache-myfaces-core-20)
@@ -9,7 +11,7 @@
 
 [Apache MyFaces Core 1.1](#apache-myfaces-core-11)
 
-[Release Verification](#Verifying-checksums)
+[Release Verification](#verifying-checksums)
 
 [2.2](/core22.md ':include')
 

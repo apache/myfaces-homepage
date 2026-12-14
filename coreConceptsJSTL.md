@@ -4,17 +4,17 @@ JSTL (JSP Standard Tag Library) is a legacy JSP-based tag library which original
 
 ## Pitfalls 
 
-There are a few considerations to keep in mind when using JSTL core tags in JSF Facelet pages. Primarily, developers must understand that JSTL tags work as TagHandlers, and not as JSF components. This means that JSTL tags will never become part of the JSF component tree - JSTL tags only run during view build time to affect the flow of the creation of the JSF component tree, and so JSTL tags can’t have access to data and values that are only available in later phases of the JSF lifecycle. Consider the following example:
+There are a few considerations to keep in mind when using JSTL core tags in JSF Facelet pages. Primarily, developers must understand that JSTL tags work as TagHandlers, and not as JSF components. This means that JSTL tags will never become part of the JSF component tree - JSTL tags only run during view build time to affect the flow of the creation of the JSF component tree, and so JSTL tags can't have access to data and values that are only available in later phases of the JSF lifecycle. Consider the following example:
 
-```
-<h:dataTable values="${items}" var="item”>
-    <c:if test="${item.enabled}”> // always evaluates to false
-      …
+```xml
+<h:dataTable value="#{items}" var="item">
+    <c:if test="#{item.enabled}"> <!-- always evaluates to false -->
+      ...
     </c:if>
-</h:datatable>
+</h:dataTable>
 ```
 
-In this case, the `<c:if>` tag will be evaluated when the tree is built, at which time `item` is not available - so the `<c:if>` will always return false. A workaround for that case would be to replace the `<c:if>` tag with a JSF component that uses `rendered`, ie. `<ui:fragment rendered="…”/>`.
+In this case, the `<c:if>` tag will be evaluated when the tree is built, at which time `item` is not available - so the `<c:if>` will always return false. A workaround for that case would be to replace the `<c:if>` tag with a JSF component that uses `rendered`, i.e. `<ui:fragment rendered="..."/>`.
 
 ## Limitations
 
@@ -24,9 +24,9 @@ In general, it is preferable to use JSF components like `ui:repeat` in place of 
 
 ## Configuration 
 
-MyFaces has configurable JSTL behavior. Originally, Facelets was donated to both MyFaces and Mojarra, so both implementations had similar JSTL behaviors (and problems). Over time, the JSTL TagHandlers provided by MyFaces were refactored and improved to address long-standing bugs in the original Facelets implementation. The new (default) JSTL TagHandlers provide better performance and behavior, but for the sake of compatibility the original "legacy" JSTL TagHandlers are still provided with MyFaces. Those "legacy” TagHandlers can be enabled with the following custom property:
+MyFaces has configurable JSTL behavior. Originally, Facelets was donated to both MyFaces and Mojarra, so both implementations had similar JSTL behaviors (and problems). Over time, the JSTL TagHandlers provided by MyFaces were refactored and improved to address long-standing bugs in the original Facelets implementation. The new (default) JSTL TagHandlers provide better performance and behavior, but for the sake of compatibility the original "legacy" JSTL TagHandlers are still provided with MyFaces. Those "legacy" TagHandlers can be enabled with the following custom property:
 
-```
+```xml
 <context-param> 
     <param-name>org.apache.myfaces.STRICT_JSF_2_FACELETS_COMPATIBILITY</param-name>
     <param-value>true</param-value>
