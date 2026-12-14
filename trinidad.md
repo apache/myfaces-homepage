@@ -1,6 +1,6 @@
 # Apache MyFaces Trinidad
 
-> :warning: **This project is in maintaneance mode**
+> :warning: **This project is in maintenance mode**
 
 Apache MyFaces Trinidad is a JSF framework including a large, enterprise quality component library, supporting critical features such as accessibility (e.g. Section 508), right-to-left languages, etc. It also includes a set of framework features, including:
 

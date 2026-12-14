@@ -1,7 +1,7 @@
 # Apache Tobago
 
 The goal of Apache Tobago is to provide the community with a well-designed set of user
-interface components based on JSF and run on MyFaces or other JSF implementations.
+interface components based on JSF that run on MyFaces or other JSF implementations.
 
 Tobago is more than just a tag library. The following statements characterize Tobago and make
 it different from other frameworks:
@@ -18,7 +18,7 @@ it different from other frameworks:
   special implementations for certain browsers. A fallback solution ensures that
   as much code is reused for new themes as possible.
 
-* A layout manager is used to arrange the components automatically. This means, no
+* A layout manager is used to arrange the components automatically. This means no
   manual laying out with HTML tables or other constructs is needed.
 
 ## News
@@ -29,7 +29,6 @@ The Apache Tobago component library in version 6.14.0 has been released.
 
 Release notes can be found in Jira.
 [Tobago 6.14.0](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12357828)
-
 
 ### November 16, 2026 Apache Tobago 6.13.0 Released
 
@@ -103,7 +102,7 @@ Release notes can be found in Jira.
 
 ### May 17, 2025 Apache Tobago 6.7.2 and 5.15.2 Released
 
-The Apache Tobago component library in version 6.7.2 and 5.15.2 has been released.
+The Apache Tobago component library in versions 6.7.2 and 5.15.2 have been released.
 
 Release notes can be found in Jira.
 [Tobago 6.7.2](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12355753)
@@ -111,7 +110,7 @@ Release notes can be found in Jira.
 
 ### March 9, 2025 Apache Tobago 6.7.1 and 5.15.1 Released
 
-The Apache Tobago component library in version 6.7.1 and 5.15.1 has been released.
+The Apache Tobago component library in versions 6.7.1 and 5.15.1 have been released.
 
 Release notes can be found in Jira.
 [Tobago 6.7.1](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12355672)

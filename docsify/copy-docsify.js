@@ -20,7 +20,6 @@ const fs = require('fs')
 const sourceDir = "node_modules/";
 const targetDir = "../resources/";
 const files = [
-  "docsify/themes/vue.css",
   "docsify/lib/docsify.min.js",
   "docsify/lib/plugins/search.min.js",
   "prismjs/components/prism-java.min.js"

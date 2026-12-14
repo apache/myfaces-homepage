@@ -1,6 +1,6 @@
 # Download Tobago Source- and Binary-Packages
 
-Most common Tobago will be used in a Maven project, so an explicit download is not needed.
+Most commonly, Tobago is used in a Maven project, so an explicit download is not needed.
 Nevertheless, here are the artifacts to download.
 
 Use the links below to download a distribution of MyFaces Tobago from
@@ -19,7 +19,7 @@ version of tar.
 ## Tobago 6.14.0 Distribution
 
 Release notes can be found in
-[Jira](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12357566)
+[Jira](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12357828)
 
 |                       | Type   | File                                                                                                          | Checksum                                                                                               | Signature                                                                                            |
 |-----------------------|--------|---------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@ Release notes can be found in
 | MyFaces Tobago        | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-2.5.3-dist.zip)         | [Checksum](https://downloads.apache.org/myfaces/binaries/myfaces-tobago-2.5.3-dist.zip.sha256)         | [Signature](https://downloads.apache.org/myfaces/binaries/myfaces-tobago-2.5.3-dist.zip.asc)         |
 | MyFaces Tobago Source | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-2.5.3-source-release.zip) | [Checksum](https://downloads.apache.org/myfaces/source/myfaces-tobago-2.5.3-source-release.zip.sha256) | [Signature](https://downloads.apache.org/myfaces/source/myfaces-tobago-2.5.3-source-release.zip.asc) |
 
-## Latest Source Code from GIT Repository
+## Latest Source Code from Git Repository
 
 The source code is available on
 [GitHub](https://github.com/apache/myfaces-tobago) and Apache
@@ -71,12 +71,12 @@ The source code is available on
 Older releases are available in the Apache
 [archive](https://archive.apache.org/dist/myfaces/).
 Those releases are only provided as historical artifacts. We strongly
-recommend not to use those releases, but upgrade to the most recent release.
+recommend not using those releases and upgrading to the most recent release.
 
 ## Verifying Checksums
 
 It is essential that you verify the integrity of the downloaded
-files using the SHA-256.
+files using the SHA-256 checksums.
 This verification ensures the
 file was not corrupted during the download or mirroring process.
 
@@ -91,19 +91,19 @@ PGP verification ensures that the file came from a certain person.
 We recommend you verify your downloads with PGP.
 
 First download the Apache MyFaces
-[KEYS](https://www.apache.org/dist/myfaces/KEYS)
+[KEYS](https://downloads.apache.org/myfaces/KEYS)
 as well as the *asc* signature file
 for the particular distribution. It is important that you get these files from the ultimate
 trusted source - the main ASF distribution site, rather than from a mirror.
 
-You need an installation of e. g. OpenPGP or GPG to check the files. More information you'll find on the
+You need an installation of e. g. OpenPGP or GPG to check the files. You'll find more information on the
 Apache [verification](https://www.apache.org/info/verification.html#CheckingSignatures)
 site.
 
 Then verify the signatures for all downloaded files. With gpg for the dist.tar.gz it looks like
 
 ```
-$ TOBAGO_VERSION=5.4.0
+$ TOBAGO_VERSION=6.14.0
 $ gpg --import KEYS
 $ gpg --verify myfaces-tobago-$TOBAGO_VERSION-dist.tar.gz.asc myfaces-tobago-$TOBAGO_VERSION-dist.tar.gz
 ```

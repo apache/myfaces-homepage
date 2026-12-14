@@ -8,9 +8,9 @@
 
 [Apache MyFaces Orchestra](#apache-myfaces-orchestra)
 
-[Apache MyFaces Extensions Scripting / Ext-Scripting](#apache-myfaces-extensions-validator-extval)
+[Apache MyFaces Extensions Validator / ExtVal](#apache-myfaces-extensions-validator-extval)
 
-[Apache MyFaces Extensions CDI / CODI](#apache-myfaces-extension-cdi-codi)
+[Apache MyFaces Extensions CDI / CODI](#apache-myfaces-extensions-cdi-codi)
 
 [Apache MyFaces Extensions Scripting / Ext-Scripting](#apache-myfaces-extensions-scripting-ext-scripting)
 

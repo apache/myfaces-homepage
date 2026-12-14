@@ -1,6 +1,6 @@
 # Apache MyFaces Extensions Validator / ExtVal
 
-> :warning: **This project is in maintaneance mode**
+> :warning: **This project is in maintenance mode**
 
 MyFaces Extensions Validator is a JSF centric validation framework.
 

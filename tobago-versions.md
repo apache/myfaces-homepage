@@ -157,7 +157,7 @@ This list is not exhaustive, additions are welcome.
       <td> [other servers]</td>
     </tr>
     <tr>
-      <th colspan="6">Browser</th>
+      <th colspan="8">Browser</th>
     </tr>
     <tr>
       <td>Internet Explorer / Edge</td>
@@ -222,7 +222,7 @@ This list is not exhaustive, additions are welcome.
       <td>with ES6 support</td>
     </tr>
     <tr>
-      <th colspan="6">Frameworks</th>
+      <th colspan="8">Frameworks</th>
     </tr>
     <tr>
       <td>CDI</td>
@@ -299,19 +299,19 @@ these old browsers are generally supported, but may have weak appearance
 it works with facelets, but not with JSP, because JSF 1.2 requires JSP 2.1
 
 [other servers]:
-other servers should work, when they are compliant to the named specifications
+other servers should work, when they are compliant with the named specifications
 
 [latest]:
-all browser supported by Bootstrap 4 are supported, these are usually the latest, stable releases
+all browsers supported by the Bootstrap version in use (Bootstrap 4 for Tobago 3 and 4, Bootstrap 5 for Tobago 5 and 6) are supported, these are usually the latest, stable releases
 
 [other browsers]:
-other browsers should work, in their actual version, when they are standard compliant to HTML 4 and CSS 2.1
+other browsers should work, in their actual version, when they are standard compliant with HTML 4 and CSS 2.1
 
 [no release]:
-Using Tobago 1.5 with JSF 1.1 is currently not part of the release, but can be build from the sources with mvn -Pjsf-1.1
+Using Tobago 1.5 with JSF 1.1 is currently not part of the release, but can be built from the sources with mvn -Pjsf-1.1
 
 [disable vh]:
-Tobago 1.5 works with JSF 2.0 when you are disable the Facelets ViewHandler from JSF 2.0 and using the
+Tobago 1.5 works with JSF 2.0 when you disable the Facelets ViewHandler from JSF 2.0 and use the
   original Facelets:
 ```
 <context-param>

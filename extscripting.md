@@ -1,8 +1,8 @@
 # Apache MyFaces Extensions Scripting / Ext-Scripting
 
-> :warning: **This project is in maintaneance mode**
+> :warning: **This project is in maintenance mode**
 
-Welcome and hello to MyFaces Extension-Scripting, short Ext-Scripting. Ext-Scripting is an extensions project for MyFaces. It tries to add scripting and rapid prototyping (artifact level hot deployment) capabilities to JSF by adding scripting languages and JSP like recompilation mechanisms. 
+Welcome and hello to MyFaces Extension-Scripting, short Ext-Scripting. Ext-Scripting is an extensions project for MyFaces. It tries to add scripting and rapid prototyping (artifact level hot deployment) capabilities to JSF by adding scripting languages and JSP-like recompilation mechanisms. 
 
 ## Links
 
