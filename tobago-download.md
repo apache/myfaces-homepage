@@ -16,27 +16,27 @@ that the *tar.gz* archives contain file names longer than 100 characters and hav
 created using GNU tar extensions. Thus, they must be untarred with a GNU compatible
 version of tar.
 
-## Tobago 6.14.0 Distribution
+## Tobago 6.14.1 Distribution
 
 Release notes can be found in
-[Jira](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12357828)
+[Jira](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12357951)
 
 |                       | Type   | File                                                                                                          | Checksum                                                                                               | Signature                                                                                            |
 |-----------------------|--------|---------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
-| MyFaces Tobago        | tar.gz | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.0-dist.tar.gz)      | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.0-dist.tar.gz.sha256)      | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.0-dist.tar.gz.asc)      |
-| MyFaces Tobago        | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.0-dist.zip)         | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.0-dist.zip.sha256)         | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.0-dist.zip.asc)         |
-| MyFaces Tobago Source | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-6.14.0-source-release.zip) | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-6.14.0-source-release.zip.sha256) | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-6.14.0-source-release.zip.asc) |
+| MyFaces Tobago        | tar.gz | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.1-dist.tar.gz)      | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.1-dist.tar.gz.sha256)      | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.1-dist.tar.gz.asc)      |
+| MyFaces Tobago        | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.1-dist.zip)         | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.1-dist.zip.sha256)         | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-6.14.1-dist.zip.asc)         |
+| MyFaces Tobago Source | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-6.14.1-source-release.zip) | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-6.14.1-source-release.zip.sha256) | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-6.14.1-source-release.zip.asc) |
 
-## Tobago 5.15.2 Distribution
+## Tobago 5.15.3 Distribution
 
 Release notes can be found in
-[Jira](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12355754)
+[Jira](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12310273&version=12355943)
 
 |                       | Type   | File                                                                                                           | Checksum                                                                                                | Signature                                                                                             |
 |-----------------------|--------|----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| MyFaces Tobago        | tar.gz | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.2-dist.tar.gz)      | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.2-dist.tar.gz.sha256)      | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.2-dist.tar.gz.asc)      |
-| MyFaces Tobago        | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.2-dist.zip)         | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.2-dist.zip.sha256)         | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.2-dist.zip.asc)         |
-| MyFaces Tobago Source | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-5.15.2-source-release.zip) | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-5.15.2-source-release.zip.sha256) | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-5.15.2-source-release.zip.asc) |
+| MyFaces Tobago        | tar.gz | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.3-dist.tar.gz)      | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.3-dist.tar.gz.sha256)      | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.3-dist.tar.gz.asc)      |
+| MyFaces Tobago        | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.3-dist.zip)         | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.3-dist.zip.sha256)         | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-tobago-5.15.3-dist.zip.asc)         |
+| MyFaces Tobago Source | zip    | [Download Site](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-5.15.3-source-release.zip) | [Checksum](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-5.15.3-source-release.zip.sha256) | [Signature](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-tobago-5.15.3-source-release.zip.asc) |
 
 ## Tobago 4.6.0 Distribution
 
@@ -103,7 +103,7 @@ site.
 Then verify the signatures for all downloaded files. With gpg for the dist.tar.gz it looks like
 
 ```
-$ TOBAGO_VERSION=6.14.0
+$ TOBAGO_VERSION=6.14.1
 $ gpg --import KEYS
 $ gpg --verify myfaces-tobago-$TOBAGO_VERSION-dist.tar.gz.asc myfaces-tobago-$TOBAGO_VERSION-dist.tar.gz
 ```
