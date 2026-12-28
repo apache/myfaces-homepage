@@ -1,6 +1,6 @@
 # Apache MyFaces Core 5.0
 
-Implementation of the Jakarta Faces 5.0 specification. This is still in development and not yet released.
+Implementation of the Jakarta Faces 5.0 specification. This is still in development; 5.0.0-M1 is the first milestone release.
 
 ## Requirements
 * Java 21
@@ -14,19 +14,25 @@ Implementation of the Jakarta Faces 5.0 specification. This is still in developm
 [Apache GitBox](https://gitbox.apache.org/repos/asf?p=myfaces.git;a=shortlog;h=refs/heads/master) / [GitHub](https://github.com/apache/myfaces/tree/master)
 
 ## Downloads
-Not yet released.
+
+|     | Mirrors                                                                                                                      | Checksum                                                                                                                     | Signature                                                                                                                                |
+|-----------------|------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| binary (tar.gz) | [myfaces-core-assembly-5.0.0-M1-bin.tar.gz](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-core-assembly-5.0.0-M1-bin.tar.gz) | [myfaces-core-assembly-5.0.0-M1-bin.tar.gz.sha512](https://downloads.apache.org/myfaces/binaries/myfaces-core-assembly-5.0.0-M1-bin.tar.gz.sha512) | [myfaces-core-assembly-5.0.0-M1-bin.tar.gz.asc](https://downloads.apache.org/myfaces/binaries/myfaces-core-assembly-5.0.0-M1-bin.tar.gz.asc) |
+| binary (zip)    | [myfaces-core-assembly-5.0.0-M1-bin.zip](https://www.apache.org/dyn/closer.lua/myfaces/binaries/myfaces-core-assembly-5.0.0-M1-bin.zip)       | [myfaces-core-assembly-5.0.0-M1-bin.zip.sha512](https://downloads.apache.org/myfaces/binaries/myfaces-core-assembly-5.0.0-M1-bin.zip.sha512)       | [myfaces-core-assembly-5.0.0-M1-bin.zip.asc](https://downloads.apache.org/myfaces/binaries/myfaces-core-assembly-5.0.0-M1-bin.zip.asc)       |
+| source (tar.gz) | [myfaces-core-assembly-5.0.0-M1-src.tar.gz](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-core-assembly-5.0.0-M1-src.tar.gz)   | [myfaces-core-assembly-5.0.0-M1-src.tar.gz.sha512](https://downloads.apache.org/myfaces/source/myfaces-core-assembly-5.0.0-M1-src.tar.gz.sha512)   | [myfaces-core-assembly-5.0.0-M1-src.tar.gz.asc](https://downloads.apache.org/myfaces/source/myfaces-core-assembly-5.0.0-M1-src.tar.gz.asc)   |
+| source (zip)    | [myfaces-core-assembly-5.0.0-M1-src.zip](https://www.apache.org/dyn/closer.lua/myfaces/source/myfaces-core-assembly-5.0.0-M1-src.zip)         | [myfaces-core-assembly-5.0.0-M1-src.zip.sha512](https://downloads.apache.org/myfaces/source/myfaces-core-assembly-5.0.0-M1-src.zip.sha512)         | [myfaces-core-assembly-5.0.0-M1-src.zip.asc](https://downloads.apache.org/myfaces/source/myfaces-core-assembly-5.0.0-M1-src.zip.asc)         |
 
 ## Dependency
 ```xml
 <dependency>
   <groupId>org.apache.myfaces.core</groupId>
   <artifactId>myfaces-api</artifactId>
-  <version>5.0.0-SNAPSHOT</version>
+  <version>5.0.0-M1</version>
 </dependency>
 <dependency>
   <groupId>org.apache.myfaces.core</groupId>
   <artifactId>myfaces-impl</artifactId>
-  <version>5.0.0-SNAPSHOT</version>
+  <version>5.0.0-M1</version>
 </dependency>
 ```
 
@@ -65,6 +71,9 @@ MyFaces core behavior can be customized, adding some web config params into your
 | jakarta.faces.WEBSOCKET_ENDPOINT_PORT| 2.3| | | Indicates the port used for websocket connections|
 | jakarta.faces.AUTOMATIC_EXTENSIONLESS_MAPPING| 4.0| false| true, false| This parameter enables automatic extensionless mapping for all JSF views|
 | jakarta.faces.EXCEPTION_TYPES_TO_IGNORE_IN_LOGGING | 5.0 | | | Defines exceptions, separated by commas, which should be skipped for logging in the ExceptionHandler. |
+| o.a.m.EXCEPTION_TYPES_TO_IGNORE_IN_LOGGING | 4.0.3, 4.1.1, 5.0 | | | MyFaces specific variant of jakarta.faces.EXCEPTION_TYPES_TO_IGNORE_IN_LOGGING. Both are honored; the exceptions of both are skipped for logging. |
+| jakarta.faces.ENABLE_CSP_NONCE | 5.0 | false | true, false | Explicitly enables Content Security Policy (CSP) nonce generation. When true, a nonce is generated for the current view (see ResourceHandler#getCurrentNonce) and the Content-Security-Policy response header is sent, using jakarta.faces.CSP_POLICY or its default. |
+| jakarta.faces.CSP_POLICY | 5.0 | script-src 'self' 'nonce-#{nonce}' 'strict-dynamic' | | The Content-Security-Policy to send. Only applied when jakarta.faces.ENABLE_CSP_NONCE is true. It must contain `#{nonce}`, which is replaced with the nonce of the current view. Other EL expressions are evaluated per request. |
 | o.a.m.VIEW_POOL_MAX_POOL_SIZE| | 5| | Defines the number of views to be held per each view metadata definition|
 | o.a.m.VIEW_POOL_MAX_DYNAMIC_PARTIAL_LIMIT| | 2| | Defines the limit of the views that cannot be reused partially|
 | o.a.m.VIEW_POOL_ENTRY_MODE| | soft| weak,soft| Defines the type of memory reference that is used to hold the view into memory|
@@ -129,6 +138,7 @@ MyFaces core behavior can be customized, adding some web config params into your
 | o.a.m.RENDER_CLEAR_JAVASCRIPT_FOR_BUTTON| 1.2.3| false| true, false, on, off, yes, no| This param renders the clear JavaScript on button necessary only for compatibility with hidden fields feature of myfaces|
 | o.a.m.WRAP_SCRIPT_CONTENT_WITH_XML_COMMENT_TAG| 2.0.1| false| true, false, on, off, yes, no| Wrap content inside script with xml comment to prevent old browsers to display it|
 | o.a.m.EARLY_FLUSH_ENABLED| 2.2.0| false| true, false| Enable or disable an early flush which allows to send e.g. the HTML-Head to the client while the rest gets rendered. It's a well known technique to reduce the time for loading a page.|
+| o.a.m.EARLY_HINTS_ENABLED| 5.0| true| true, false| Announce the stylesheets, scripts and fonts of a view as `Link: <url>;rel=preload` headers and send them as HTTP 103 Early Hints (RFC 8297) right after the head resources have been rendered, so the client can start fetching them while the rest of the response is still being rendered. The 103 interim response is only sent over HTTP/2 or later and on containers implementing Servlet 6.2 `HttpServletResponse#sendEarlyHints()`.|
 | o.a.m.RENDER_FORM_VIEW_STATE_AT_BEGIN| 2.2.4| false| true,false| This param makes h:form component to render the view state and other hidden fields at the beginning of the form|
 | o.a.m.USE_MULTIPLE_JS_FILES_FOR_JSF_UNCOMPRESSED_JS| 2.0.1| false| true,false| If this param is true and the project stage is development mode, the source JavaScript files will be loaded separately instead have all in just one file, to preserve line numbers and make JavaScript debugging of the default jsf JavaScript file more simple|
 | o.a.m.JSF_JS_MODE| 2.0.10,2.1.4| normal| normal, minimal-modern, minimal| Define the mode used for jsf|
@@ -137,7 +147,6 @@ MyFaces core behavior can be customized, adding some web config params into your
 ### ViewHandler
 | Name | Since | Default value | Expected values | Description |
 | ---- | ---- | ---- | ---- | ---- |
-| jakarta.faces.DEFAULT_SUFFIX| 1.1| .xhtml .view.xml | | Indicate the default suffixes, separated by spaces to derive the default file URI used by JSF to create views and render pages|
 | jakarta.faces.FACELETS_SUFFIX| 2.0| .xhtml| | The default extension used to handle facelets pages|
 | jakarta.faces.FACELETS_VIEW_MAPPINGS| 2.0| | | Set of extensions handled by facelets, separated by ';'|
 | o.a.m.VIEWID_CACHE_SIZE| 2.0.2| 500| | Controls the size of the viewId related caches: VIEWID_EXISTS_CACHE_ENABLED, VIEWID_PROTECTED_CACHE_ENABLED, VIEWID_DERIVE_CACHE_ENABLED|
@@ -148,6 +157,7 @@ MyFaces core behavior can be customized, adding some web config params into your
 | o.a.m.COMPONENT_UNIQUE_IDS_CACHE_SIZE| 2.0.13, 2.1.7| 300| | Set the size of the cache used to store strings generated using SectionUniqueIdCounter for component ids|
 | o.a.m.STRICT_JSF_2_VIEW_NOT_FOUND| 2.1.13| false| true,false| If this param is set to true, a check will be done in Restore View Phase to check if the viewId exists or not and if it does not exist, a 404 response will be thrown|
 | o.a.m.STRICT_JSF_2_FACELETS_COMPATIBILITY| 2.2.0| false| true,false| This param makes components like c:set, ui:param and templating components like ui:decorate, ui:composition and ui:include to behave like the ones provided originally in facelets 1_1_x|
+| o.a.m.FACELETS_ADDITIONAL_ALLOWED_FILES| 5.0.0| | | Comma separated list of additional files that may be included from a Facelet (e.g. with ui:include or ui:decorate), besides the Facelet suffixes and the built-in defaults (.xhtml, .html, .jsf, .faces). An entry is either an extension pattern like `*.jpg` or an exact file name like `abc.txt`. Well-known configuration files (web.xml, faces-config.xml, ...) cannot be included, unless listed with their exact file name. Only list files that are meant to be included.|
 
 ###  Resources
 | Name | Since | Default value | Expected values | Description |
@@ -165,8 +175,6 @@ MyFaces core behavior can be customized, adding some web config params into your
 | Name | Since | Default value | Expected values | Description |
 | ---- | ---- | ---- | ---- | ---- |
 | jakarta.faces.STATE_SAVING_METHOD| 1.1| server| server,client| Define the state method to be used. There are two different options defined by the specification: 'client' and 'server' state.|
-| jakarta.faces.FULL_STATE_SAVING_VIEW_IDS| 2.0| | | Indicate the viewId(s) separated by commas that should be saved and restored fully, without use Partial State Saving (PSS)|
-| jakarta.faces.PARTIAL_STATE_SAVING| 2.0| true (false with 1.2 webapps)| true,false| Enable or disable partial state saving algorithm|
 | jakarta.faces.SERIALIZE_SERVER_STATE| 2.2| false| true,false| Indicate if the state should be serialized before save it on the session|
 | o.a.m.USE_ENCRYPTION| 1.1| true| true,false| Indicate if the view state is encrypted or not|
 | o.a.m.SECRET| 1.1| | | Defines the secret (Base64 encoded) used to initialize the secret key for encryption algorithm|
@@ -197,7 +205,7 @@ MyFaces core behavior can be customized, adding some web config params into your
 | o.a.m.COMPRESS_STATE_IN_SESSION| 1.1| true| true,false| Indicates that the serialized state will be compressed before it is written to the session|
 | o.a.m.USE_FLASH_SCOPE_PURGE_VIEWS_IN_SESSION| 2.0.6| false| true, false| Allow use flash scope to keep track of the views used in session and the previous ones, so server side state saving can delete old views even if POST-REDIRECT-GET pattern is used|
 | o.a.m.AUTOCOMPLETE_OFF_VIEW_STATE| 2.2.8, 2.1.18, 2.0.24| one-time-code| one-time-code, true, false| Add autocomplete attribute to the view state hidden field. Default changed to one-time-code in 4.1.4. true renders autocomplete="off", false disables the attribute|
-| o.a.m.NUMBER_OF_VIEWS_IN_SESSION| 1.1| 20| | Defines the amount (default = 20) of the latest views are stored in session|
+| o.a.m.NUMBER_OF_VIEWS_IN_SESSION| 1.1| 20| | Defines the amount (default = 20) of the latest views are stored in session. Since 5.0 it also defines the max number of active view scopes (the storages of @ViewScoped beans) per session, for both server and client state saving. If the limit is exceeded, the least recently used view scope is destroyed|
 | o.a.m.NUMBER_OF_SEQUENTIAL_VIEWS_IN_SESSION| 2.0.6| 4| | Indicates the amount of views (default is not active) that should be stored in session between sequential POST or POST-REDIRECT-GET if org.apache.myfaces.USE_FLASH_SCOPE_PURGE_VIEWS_IN_SESSION is true.|
 | o.a.m.CHECK_ID_PRODUCTION_MODE| 2.0.12, 2.1.6| auto| true, auto, false| Define how duplicate ids are checked when ProjectStage is Production, by default (auto) it only check ids of components that does not encapsulate markup (like facelets UILeaf)|
 | o.a.m.NUMBER_OF_FLASH_TOKENS_IN_SESSION| 2.2.6| | | Indicate the max number of flash tokens stored into session|

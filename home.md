@@ -64,7 +64,7 @@
 <tr><td><a href="#/core30">3.0</a></td><td>Jakarta Faces 3.0</td><td>Jakarta EE 9</td><td>8+</td><td>5.0+</td><td><a href="#/core30?id=downloads">3.0.4</a></td><td><span class="mf-status">Maintained</span></td></tr>
 <tr><td><a href="#/core23next">2.3-next</a></td><td>JSF 2.3</td><td>Java EE 8</td><td>11+</td><td>3.0+</td><td><a href="#/core23next?id=downloads">2.3-next-M9</a></td><td><span class="mf-status">Maintained</span></td></tr>
 <tr><td><a href="#/core23">2.3</a></td><td>JSF 2.3</td><td>Java EE 8</td><td>8+</td><td>2.5+</td><td><a href="#/core23?id=downloads">2.3.12</a></td><td><span class="mf-status">Maintained</span></td></tr>
-<tr><td><a href="#/core50">5.0</a></td><td>Jakarta Faces 5.0</td><td>Jakarta EE 12</td><td>17+</td><td>6.1+</td><td>5.0.0-SNAPSHOT</td><td><span class="mf-status">In development</span></td></tr>
+<tr><td><a href="#/core50">5.0</a></td><td>Jakarta Faces 5.0</td><td>Jakarta EE 12</td><td>17+</td><td>6.1+</td><td><a href="#/core50?id=downloads">5.0.0-M1</a></td><td><span class="mf-status">In development</span></td></tr>
 </tbody>
 </table>
 </div>

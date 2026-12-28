@@ -1,4 +1,10 @@
 # News
+## December 28, 2026 - MyFaces Core 5.0.0-M1 released
+MyFaces Core 5.0.0-M1 has been released. It is available from the [Download](/core50?id=downloads) page, and in the central Maven repository under Group ID "org.apache.myfaces.core".
+
+Release notes can be found here: [5.0.0-M1](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=10600&version=12353501)
+
+
 ## September 4, 2026 - MyFaces Core 4.1.4 released
 MyFaces Core 4.1.4 has been released. It is available from the [Download](/core41?id=downloads) page, and in the central Maven repository under Group ID "org.apache.myfaces.core".
 
