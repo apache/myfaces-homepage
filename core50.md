@@ -78,7 +78,7 @@ MyFaces core behavior can be customized, adding some web config params into your
 | o.a.m.VIEW_POOL_MAX_DYNAMIC_PARTIAL_LIMIT| | 2| | Defines the limit of the views that cannot be reused partially|
 | o.a.m.VIEW_POOL_ENTRY_MODE| | soft| weak,soft| Defines the type of memory reference that is used to hold the view into memory|
 | o.a.m.VIEW_POOL_DEFERRED_NAVIGATION| | false| true, false| Defines if the view pool uses deferred navigation to recycle views when navigation is performed|
-| o.a.m.USE_LAMBDAS_OVER_REFLECTION| 5.0| false | true,false| Defines if Lambdas should be used for getter/setter instead of Reflection|
+| o.a.m.USE_LAMBDAS_OVER_REFLECTION| 4.1.1, 5.0| false | true,false| Defines if Lambdas should be used for getter/setter instead of Reflection|
 | o.a.m.CONFIG_REFRESH_PERIOD| 1.1| 2| | Set the time in seconds that check for updates of web.xml and faces-config descriptors and refresh the configuration. This param is valid only if project stage is not production. Set this param to 0 disable this feature.|
 | o.a.m.VALIDATE_XML| 2.0| | true, false, on, off, yes, no| If set to <code>true</code>, tag library XML files and faces config XML files using schema will be validated during application start up|
 | o.a.m.FACES_INIT_PLUGINS| 2.0| | | comma delimited list of plugin classes which can be hooked into myfaces|
@@ -205,7 +205,7 @@ MyFaces core behavior can be customized, adding some web config params into your
 | o.a.m.COMPRESS_STATE_IN_SESSION| 1.1| true| true,false| Indicates that the serialized state will be compressed before it is written to the session|
 | o.a.m.USE_FLASH_SCOPE_PURGE_VIEWS_IN_SESSION| 2.0.6| false| true, false| Allow use flash scope to keep track of the views used in session and the previous ones, so server side state saving can delete old views even if POST-REDIRECT-GET pattern is used|
 | o.a.m.AUTOCOMPLETE_OFF_VIEW_STATE| 2.2.8, 2.1.18, 2.0.24| one-time-code| one-time-code, true, false| Add autocomplete attribute to the view state hidden field. Default changed to one-time-code in 4.1.4. true renders autocomplete="off", false disables the attribute|
-| o.a.m.NUMBER_OF_VIEWS_IN_SESSION| 1.1| 20| | Defines the amount (default = 20) of the latest views are stored in session. Since 5.0 it also defines the max number of active view scopes (the storages of @ViewScoped beans) per session, for both server and client state saving. If the limit is exceeded, the least recently used view scope is destroyed|
+| o.a.m.NUMBER_OF_VIEWS_IN_SESSION| 1.1| 20| | Defines the amount (default = 20) of the latest views are stored in session. Since 4.0.5, 4.1.5 and 5.0 it also defines the max number of active view scopes (the storages of @ViewScoped beans) per session, for both server and client state saving. If the limit is exceeded, the least recently used view scope is destroyed|
 | o.a.m.NUMBER_OF_SEQUENTIAL_VIEWS_IN_SESSION| 2.0.6| 4| | Indicates the amount of views (default is not active) that should be stored in session between sequential POST or POST-REDIRECT-GET if org.apache.myfaces.USE_FLASH_SCOPE_PURGE_VIEWS_IN_SESSION is true.|
 | o.a.m.CHECK_ID_PRODUCTION_MODE| 2.0.12, 2.1.6| auto| true, auto, false| Define how duplicate ids are checked when ProjectStage is Production, by default (auto) it only check ids of components that does not encapsulate markup (like facelets UILeaf)|
 | o.a.m.NUMBER_OF_FLASH_TOKENS_IN_SESSION| 2.2.6| | | Indicate the max number of flash tokens stored into session|
